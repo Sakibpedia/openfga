@@ -30,9 +30,6 @@ var tracer = otel.Tracer("openfga/pkg/typesystem")
 type ctxKey string
 
 const (
-	// SchemaVersion1_0 for the authorization models.
-	SchemaVersion1_0 string = "1.0"
-
 	// SchemaVersion1_1 for the authorization models.
 	SchemaVersion1_1 string = "1.1"
 
